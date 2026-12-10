@@ -1,0 +1,32 @@
+.stock-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.stock-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.stock-card-header h4 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.screener-link {
+  flex-shrink: 0;
+  font-size: 0.85rem;
+  text-decoration: none;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 4px 10px;
+}
+
+.stock-card-badges {
+  margin-bottom: 6px;
+}

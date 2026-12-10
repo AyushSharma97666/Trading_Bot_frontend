@@ -1,0 +1,81 @@
+.top-stocks-page h1 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.top-stocks-page > p.muted {
+  margin-bottom: 20px;
+}
+
+.result-meta {
+  margin-bottom: 12px !important;
+}
+
+.error-banner {
+  background: var(--red-bg);
+  color: var(--red);
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 16px;
+}
+
+.tabs button {
+  background: none;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  color: var(--text);
+  opacity: 0.7;
+  border-bottom: 2px solid transparent;
+}
+
+.tabs button.tab-active {
+  opacity: 1;
+  font-weight: 600;
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.chart-range-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.stock-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 900px) {
+  .stock-card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.stocks-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+
+.stocks-table th,
+.stocks-table td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.stocks-table th {
+  opacity: 0.7;
+  font-weight: 600;
+}
