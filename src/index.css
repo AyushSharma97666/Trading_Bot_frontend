@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Deliberate palette: deep navy/gold financial-dashboard theme, light
+   by default, swapping to a charcoal dark mode under the reader's own
+   system preference. Gain/loss colors (positive/negative) stay fixed
+   green/red in both themes - that's a semantic convention, not a
+   theme-dependent choice. */
+:root {
+  --color-bg: #f7f4ee;
+  --color-surface: #ffffff;
+  --color-surface-alt: #efeae1;
+  --color-border: #e2dccf;
+  --color-ink: #16202e;
+  --color-ink-muted: #5b6472;
+  --color-accent: #b8842e;
+  --color-accent-ink: #ffffff;
+  --color-positive: #1f7a4d;
+  --color-negative: #b1293b;
+  --color-neutral: #6b7280;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0e1420;
+    --color-surface: #161d2c;
+    --color-surface-alt: #1e2638;
+    --color-border: #2a3347;
+    --color-ink: #ece8df;
+    --color-ink-muted: #9aa3b5;
+    --color-accent: #d9a441;
+    --color-accent-ink: #1a1304;
+    --color-positive: #3fbe7d;
+    --color-negative: #e35b6e;
+    --color-neutral: #8b93a1;
+  }
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+}
