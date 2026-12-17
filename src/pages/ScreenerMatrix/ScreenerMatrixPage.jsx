@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { fetchScreenerMatrix } from '../../api/tradingApi'
+import ConcallSummary from '../../components/ConcallSummary'
 import ScreenerMatrixTable from '../../components/ScreenerMatrixTable'
 import { normalizeSymbol } from '../../utils/normalizeSymbol'
 
@@ -86,6 +87,8 @@ export default function ScreenerMatrixPage() {
       )}
 
       {symbol && matrix && !loading && !error && <ScreenerMatrixTable matrix={matrix} />}
+
+      {symbol && <ConcallSummary symbol={symbol} />}
     </div>
   )
 }
